@@ -1,6 +1,6 @@
 cask "vane" do
-  version "0.2.9"
-  sha256 "00cdd5bfa09a9ce3eab6be034c6eebfcc6d00d37afe6e1a42758e1a5f16dde73"
+  version "0.3.0"
+  sha256 "d8cdd5bfa09a9ce3eab6be034c6eebfcc6d00d37afe6e1a42758e1a5f16dde73"
 
   url "https://github.com/notnaki/vane/releases/download/v#{version}/Vane.zip"
   name "Vane"
